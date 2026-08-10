@@ -1,0 +1,75 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+pip-wheel-metadata/
+*.manifest
+*.spec
+
+# Virtual env
+.venv/
+venv/
+ENV/
+env/
+
+# Test / coverage
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# IDE / editor
+.idea/
+.vscode/*
+!.vscode/launch.json
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Env / secrets
+.env
+.env.*
+*.pem
+cookies.txt
+cookie.json
+
+# Local media & temp (keep small demo assets if needed)
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+*.tmp
+*.log
+_temp/
+tmp/
+temp/
+
+# Generated / debug leftovers
+_js_*.js
+_parse_*.py
+_try_*.py
+_media_*.txt
+_title_val.txt
+_a3b6.js
+_richtext_*.js
+_rt_*.txt
+finder_video_img.jpeg
+*_cover.jpg
+*_cover.jpeg
+*_cover.png
